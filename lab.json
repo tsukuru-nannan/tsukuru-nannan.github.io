@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-22",
+  "updated": "2026-11-29",
   "categories": [
     {
       "id": "openclaw",
@@ -364,10 +364,21 @@
       "id": "lecture-resume-app",
       "category": "tools",
       "emoji": "🎙️",
-      "title": "授業レジュメ自動作成アプリ",
-      "description": "授業の録音から、自分好みのレジュメを作るアプリをCodexで作成。録音や文字起こしを入れると、内容を整理して画像入りのPowerPointにまとめてくれる。今はWhisperの文字起こしをそのまま入れていて、聞き間違いを直す工程はまだ入れていない。",
-      "tweet_url": "https://x.com/syokuninradio/status/2124086000251277796",
-      "date": "2026-11-21",
+      "title": "授業レジュメ工房",
+      "description": "授業の録音や文字起こしを複数取り込んで内容を整理し、説明図を作って、編集できるPowerPointに出力するアプリ。途中保存と再開、作成後の修正もできる。Codexで5日間かけて開発し、2026-11-28にGitHubで公開。実際に毎回の復習に使っている。",
+      "related_posts": [
+        {
+          "url": "https://x.com/syokuninradio/status/2124086000251277796",
+          "label": "最初の投稿（2026-11-21）"
+        },
+        {
+          "url": "https://x.com/syokuninradio/status/2126454851836027076",
+          "label": "ポッドキャストの投稿（2026-11-28）"
+        }
+      ],
+      "repo_url": "https://github.com/tsukuru-nannan/lesson-handout-studio",
+      "tweet_url": "https://x.com/syokuninradio/status/2126659040570990818",
+      "date": "2026-11-28",
       "tools": [
         "Codex",
         "Whisper",
@@ -377,7 +388,7 @@
         "AI",
         "授業",
         "レジュメ",
-        "文字起こし"
+        "教育DX"
       ]
     },
     {

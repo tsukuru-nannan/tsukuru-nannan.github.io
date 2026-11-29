@@ -122,6 +122,22 @@
     return links;
   }
 
+  function repoLink(item) {
+    var raw = item && item.repo_url;
+    if (typeof raw !== 'string') return null;
+    try {
+      var parsed = new URL(raw.trim());
+      if (parsed.protocol !== 'https:' || parsed.username || parsed.password) return null;
+      var host = parsed.hostname.toLowerCase();
+      if (host === 'www.github.com') host = 'github.com';
+      if (host !== 'github.com') return null;
+      if (!/^\/[A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+\/?$/.test(parsed.pathname)) return null;
+      return { url: 'https://github.com' + parsed.pathname.replace(/\/+$/, ''), label: 'GitHub' };
+    } catch (error) {
+      return null;
+    }
+  }
+
   function createLabCard(item) {
     var card = document.createElement('article');
     card.className = 'lab-card';
@@ -141,6 +157,8 @@
     var cardLinks = [];
     var docLink = documentLink(item);
     if (docLink) cardLinks.push(docLink);
+    var sourceLink = repoLink(item);
+    if (sourceLink) cardLinks.push(sourceLink);
     relatedPostLinks(item).forEach(function (related) {
       cardLinks.push(related);
     });
