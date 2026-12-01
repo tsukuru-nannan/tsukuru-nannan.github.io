@@ -72,8 +72,19 @@ def parse_feed(data):
     return sorted(episodes, key=lambda item: (item["published"], item["id"]), reverse=True)
 
 
+def feed_request_url(url, now=None):
+    parts = urlsplit(url)
+    stamp = str(int(time.time() if now is None else now))
+    query = f"{parts.query}&_={stamp}" if parts.query else f"_={stamp}"
+    return urlunsplit((parts.scheme, parts.netloc, parts.path, query, parts.fragment))
+
+
 def fetch_feed(url):
-    request = Request(url, headers={"User-Agent": "TsukuruNannan-RSS-Updater/1.0"})
+    request = Request(feed_request_url(url), headers={
+        "User-Agent": "TsukuruNannan-RSS-Updater/1.0",
+        "Cache-Control": "no-cache",
+        "Pragma": "no-cache",
+    })
     for attempt in range(3):
         try:
             with urlopen(request, timeout=30) as response:
