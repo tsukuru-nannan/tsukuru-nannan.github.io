@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-12-01",
   "categories": [
     {
       "id": "openclaw",
@@ -358,6 +358,32 @@
         "CAM",
         "工作機械",
         "失敗談"
+      ]
+    },
+    {
+      "id": "podcast-semi-auto-app",
+      "category": "tools",
+      "emoji": "📻",
+      "title": "ポッドキャスト半自動配信アプリ",
+      "description": "自分のポッドキャストの配信作業を楽にするアプリ。音声編集、文字起こし、タイトル・概要欄・アートワークづくりから、X・Instagram・YouTubeの告知予約までをひとつのアプリで進められる。Spotifyでの公開だけは手動の半自動だが、実際に使ってみて十分便利だった。Codexで開発。",
+      "related_posts": [
+        {
+          "url": "https://x.com/syokuninradio/status/2126500000763195783",
+          "label": "最初の紹介投稿（2026-11-28）"
+        }
+      ],
+      "tweet_url": "https://x.com/syokuninradio/status/2127538445262135550",
+      "date": "2026-12-01",
+      "tools": [
+        "Codex",
+        "Cloudinary",
+        "Buffer"
+      ],
+      "tags": [
+        "ポッドキャスト",
+        "自動化",
+        "自作ツール",
+        "生成AI"
       ]
     },
     {
