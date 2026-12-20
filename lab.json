@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-20",
   "categories": [
     {
       "id": "openclaw",
@@ -9,9 +9,9 @@
     },
     {
       "id": "grokbot",
-      "name": "Grok Bot",
+      "name": "Dots Grokbot Muse",
       "emoji": "🤖",
-      "description": "Grok Botに頼んで作ってもらったもの。身近な困りごとをAIにモデリングしてもらう実験です。"
+      "description": "Dots・Grokbot・MuseなどのAIと一緒に作ったもの。身近な道具のモデリングや3Dプリントの記録です。"
     },
     {
       "id": "ai-inspection",
@@ -39,6 +39,31 @@
     }
   ],
   "items": [
+    {
+      "id": "roller-slide-sled-hook",
+      "category": "grokbot",
+      "emoji": "🛷",
+      "title": "ローラー滑り台のそり掛け",
+      "description": "以前OpenClawで作った傘かけの3MFをDotで改造。棚板に挟む部分はそのまま、丸い穴を上向きのJ字フックに置き換えて3Dプリントしました。ローラー滑り台で使う子どものそりが、傘の隣に収まりました。",
+      "related_posts": [
+        {
+          "url": "https://x.com/syokuninradio/status/2070779800239948190",
+          "label": "改造前の傘かけ"
+        }
+      ],
+      "tweet_url": "https://x.com/syokuninradio/status/2134554253624783167",
+      "date": "2026-12-20",
+      "tools": [
+        "Dot",
+        "OpenClaw",
+        "3Dプリンター"
+      ],
+      "tags": [
+        "便利グッズ",
+        "AI設計",
+        "3MF"
+      ]
+    },
     {
       "id": "smartphone-case",
       "category": "openclaw",
