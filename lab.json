@@ -65,6 +65,24 @@
       ]
     },
     {
+      "id": "voice-clone-short-video",
+      "category": "grokbot",
+      "emoji": "🎬",
+      "title": "ボイスクローンで作った告知ショート動画",
+      "description": "MuseにイロドリTTSで自分のボイスクローンを作らせ、ポッドキャストの文字起こしから告知ショート動画を生成。キャラクター・検査機器・インプレッサは自分の写真を渡して指示しました。",
+      "tweet_url": "https://x.com/syokuninradio/status/2133807396439175639",
+      "date": "2026-12-18",
+      "tools": [
+        "Muse",
+        "イロドリTTS"
+      ],
+      "tags": [
+        "ポッドキャスト",
+        "AI動画",
+        "ボイスクローン"
+      ]
+    },
+    {
       "id": "smartphone-case",
       "category": "openclaw",
       "emoji": "📱",
