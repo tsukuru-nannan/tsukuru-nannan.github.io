@@ -521,6 +521,96 @@
           transform: translateY(-2px);
       }
 
+      /* --- ポッドキャスト配信先 --- */
+      .hero-platforms {
+          width: 100%;
+          max-width: 640px;
+          margin-top: 26px;
+      }
+
+      .hero-platforms-title {
+          margin: 0 0 12px;
+          font-size: 0.95rem;
+          font-weight: 700;
+          color: rgba(255, 255, 255, 0.92);
+      }
+
+      .hero-platform-grid {
+          display: grid;
+          grid-template-columns: repeat(3, minmax(0, 1fr));
+          gap: 10px;
+      }
+
+      .hero-platform-link {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          gap: 8px;
+          min-height: 54px;
+          padding: 10px 12px;
+          box-sizing: border-box;
+          border: 1px solid rgba(255, 255, 255, 0.28);
+          border-radius: 12px;
+          background: rgba(255, 255, 255, 0.12);
+          color: #fff;
+          text-decoration: none;
+          font-size: 0.92rem;
+          font-weight: 800;
+          line-height: 1.35;
+          text-align: center;
+          transition: background 0.2s ease, transform 0.2s ease;
+      }
+
+      a.hero-platform-link:hover {
+          background: rgba(255, 255, 255, 0.24);
+          transform: translateY(-2px);
+      }
+
+      a.hero-platform-link:focus-visible {
+          outline: 3px solid var(--accent-yellow);
+          outline-offset: 3px;
+      }
+
+      .hero-platform-dot {
+          flex: 0 0 9px;
+          width: 9px;
+          height: 9px;
+          border-radius: 50%;
+          background: var(--platform-color, #fff);
+      }
+
+      .hero-platform-label {
+          display: flex;
+          flex-direction: column;
+          align-items: flex-start;
+          text-align: left;
+      }
+
+      .hero-platform-label small {
+          font-size: 0.72rem;
+          font-weight: 600;
+          color: rgba(255, 255, 255, 0.82);
+      }
+
+      .hero-platform-pending {
+          background: rgba(255, 255, 255, 0.06);
+          border-style: dashed;
+      }
+
+      @media (max-width: 768px) {
+          .hero-platforms {
+              margin-top: 22px;
+          }
+          .hero-platform-grid {
+              grid-template-columns: repeat(2, minmax(0, 1fr));
+              gap: 8px;
+          }
+          .hero-platform-link {
+              font-size: 0.86rem;
+              padding: 10px 8px;
+          }
+      }
+
       .hero-caption {
           margin-top: 18px;
           font-size: 0.92rem;
@@ -857,7 +947,18 @@
 
               <div class="hero-actions">
                   <a href="#latest" class="btn-hero-primary">🎧 最新回を聴く</a>
-                  <a href="https://www.youtube.com/channel/UCNb-dMM0Q_6WHa072qbMiFA" target="_blank" rel="noopener noreferrer" class="btn-hero-secondary">▶ YouTubeを見る</a>
+              </div>
+
+              <div class="hero-platforms" aria-labelledby="hero-platforms-title">
+                  <p class="hero-platforms-title" id="hero-platforms-title">お好きなサービスで聴く</p>
+                  <div class="hero-platform-grid">
+                      <a class="hero-platform-link" href="https://open.spotify.com/show/0cvfNyNphMFJvcEDbmEgAp" target="_blank" rel="noopener noreferrer"><span class="hero-platform-dot" style="--platform-color: #1ed760" aria-hidden="true"></span><span class="hero-platform-label">Spotify</span></a>
+                      <a class="hero-platform-link" href="https://podcasts.apple.com/jp/podcast/id6855219126" target="_blank" rel="noopener noreferrer"><span class="hero-platform-dot" style="--platform-color: #d5a4ff" aria-hidden="true"></span><span class="hero-platform-label">Apple Podcasts</span></a>
+                      <a class="hero-platform-link" href="https://www.youtube.com/channel/UCNb-dMM0Q_6WHa072qbMiFA" target="_blank" rel="noopener noreferrer"><span class="hero-platform-dot" style="--platform-color: #ff5252" aria-hidden="true"></span><span class="hero-platform-label">YouTube</span></a>
+                      <a class="hero-platform-link" href="https://music.youtube.com/search?q=%E3%81%A4%E3%81%8F%E3%82%8B%E3%81%A3%E3%81%A6%E4%BD%95%E3%81%AA%E3%82%93%EF%BC%9F%20%E3%81%97%E3%82%87%E3%81%8F%E3%81%AB%E3%82%93%E3%81%95%E3%82%93" target="_blank" rel="noopener noreferrer"><span class="hero-platform-dot" style="--platform-color: #ff5252" aria-hidden="true"></span><span class="hero-platform-label">YouTube Music<small>番組を検索</small></span></a>
+                      <a class="hero-platform-link" href="https://stand.fm/channels/68612191ead483932575df3d" target="_blank" rel="noopener noreferrer"><span class="hero-platform-dot" style="--platform-color: #80d8d2" aria-hidden="true"></span><span class="hero-platform-label">stand.fm</span></a>
+                      <div class="hero-platform-link hero-platform-pending"><span class="hero-platform-dot" style="--platform-color: #4dd0e1" aria-hidden="true"></span><span class="hero-platform-label">Amazon Music / Audible<small>配信準備中</small></span></div>
+                  </div>
               </div>
 
           </div>
